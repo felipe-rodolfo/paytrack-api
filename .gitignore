@@ -1,0 +1,7 @@
+mysql_data/
+
+.env
+
+.idea/
+.vscode/
+*.DS_Store
