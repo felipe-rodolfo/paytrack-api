@@ -2,6 +2,7 @@
 
 namespace App\Domain\Transaction\Repositories;
 
+use App\Domain\Transaction\Models\Transaction;
 use Illuminate\Pagination\LengthAwarePaginator;
 
 interface TransadtionRepositoryInterface
